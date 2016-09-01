@@ -1,8 +1,9 @@
 **Testing Rig** ([PCPartPicker Build](https://ca.pcpartpicker.com/user/Shade/saved/#view=MzszK8))
 
-* **OS:** KDE Neon
 * **CPU:** AMD Phenom II X4 960T Black 3.0GHz Quad-Core Processor
 * **GPU:** AMD XFX R7 370
+* **OS:** KDE Neon (Ubuntu 16.04)
+* **GPU Driver:** Mesa 11.2.0 (`glxinfo | grep OpenGL`)
 
 **Tags**
 
