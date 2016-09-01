@@ -24,10 +24,6 @@
 * Water droplets are squares.
 * Can only rotate 720 degrees before you stop. Looks like mouse isn't captured and fixed in the middle as it sometimes it's an invisible wall in the menu.
 
-
-## Sid Meier's Civilization V ![](https://img.shields.io/badge/-Playable-green.svg) ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
-* Cannot launch via Steam. Must launch `~/.steam/steam/steamapps/common/Sid Meier's Civilization V/Civ5XP`
-
 ## Dead Island ![](https://img.shields.io/badge/-Unplayable-red.svg)
 * Crashed while loading prologue.
 
@@ -62,6 +58,8 @@
   * Crashed at second stealth kill during tutorial (on medium settings).
   * Crashed at fight fight after attack tutorial (on low settings) when looking at fire.
 
+## Sid Meier's Civilization V ![](https://img.shields.io/badge/-Playable-green.svg) ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
+* Cannot launch via Steam. Must launch `~/.steam/steam/steamapps/common/Sid Meier's Civilization V/Civ5XP`
 
 ## Torchlight ![](https://img.shields.io/badge/-PlayOnLinux-yellowgreen.svg) ![](https://img.shields.io/badge/-Playable-brightgreen.svg)  ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
 * PlayOnLinux uses Wine 1.4.1, which did not show in the volume mixer in the taskbar. It also loaded the game without sound on the second launch (while minimized). Updating it to Wine 1.9.16-staging fixed it.
