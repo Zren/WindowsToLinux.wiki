@@ -1,7 +1,10 @@
-* Testing Rig ([PCPartPicker Build](https://ca.pcpartpicker.com/user/Shade/saved/#view=MzszK8)):
-  * OS: KDE Neon
-  * CPU: AMD Phenom II X4 960T Black 3.0GHz Quad-Core Processor
-  * GPU: AMD XFX R7 370
+**Testing Rig** ([PCPartPicker Build](https://ca.pcpartpicker.com/user/Shade/saved/#view=MzszK8))
+
+* **OS:** KDE Neon
+* **CPU:** AMD Phenom II X4 960T Black 3.0GHz Quad-Core Processor
+* **GPU:** AMD XFX R7 370
+
+**Tags**
 
 ![](https://img.shields.io/badge/-Playable-green.svg)
 ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
