@@ -43,10 +43,10 @@
   * wine-staging + "Enable CMST for better graphic performance"
 * Still only runs at 1-20 FPS (unplayable)
 
-## Half Life 2 ![](https://img.shields.io/badge/-Playable-brightgreen.svg)
+## Half Life 2 ![](https://img.shields.io/badge/-Playable-green.svg)
 * Froze once during "follow freeman" rooftop. [Step 49 in this walkthrough](http://www.visualwalkthroughs.com/halflife2/followfreeman2/followfreeman2.htm). Pure chance since I'd been running all over that area beforehand. First time I've tried playing HL2 after suspending my PC. Managed to complete the game after rebooting without issues.
 
-## Insurgency ![](https://img.shields.io/badge/-Playable-brightgreen.svg) ![](https://img.shields.io/badge/-FPS Drops-yellow.svg)
+## Insurgency ![](https://img.shields.io/badge/-Playable-green.svg) ![](https://img.shields.io/badge/-FPS Drops-yellow.svg)
 * Models lost textures after map change (compositor on) (map: vertically) (2 times)
 * Sinjar Night Push has FPS Drops to 15FPS from 40-60FPS
 * Crashed on Sinjar Day once.
@@ -62,10 +62,10 @@
 ## Sid Meier's Civilization V ![](https://img.shields.io/badge/-Playable-green.svg) ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
 * Cannot launch via Steam. Must launch `~/.steam/steam/steamapps/common/Sid Meier's Civilization V/Civ5XP`
 
-## Torchlight ![](https://img.shields.io/badge/-PlayOnLinux-yellowgreen.svg) ![](https://img.shields.io/badge/-Playable-brightgreen.svg)  ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
+## Torchlight ![](https://img.shields.io/badge/-PlayOnLinux-yellowgreen.svg) ![](https://img.shields.io/badge/-Playable-green.svg)  ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
 * PlayOnLinux uses Wine 1.4.1, which did not show in the volume mixer in the taskbar. It also loaded the game without sound on the second launch (while minimized). Updating it to Wine 1.9.16-staging fixed it.
 
-## Transistor ![](https://img.shields.io/badge/-Playable-brightgreen.svg)
+## Transistor ![](https://img.shields.io/badge/-Playable-green.svg)
 * Screen froze once when arranging skills.
 
 ## TF2 ![](https://img.shields.io/badge/-Crashes-yellow.svg) ![](https://img.shields.io/badge/-Unplayable-red.svg)
