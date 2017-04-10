@@ -58,6 +58,15 @@
     `force_glsl_extensions_warn=true MESA_EXTENSION_OVERRIDE=GL_ARB_arrays_of_arrays %command%`
   * Crashed at second stealth kill during tutorial (on medium settings).
   * Crashed at fight fight after attack tutorial (on low settings) when looking at fire.
+* With Mesa 17, runs fine.
+* To skip "GPU not supported warning". We need to overwrite
+
+```
+cd ~/.steam/steam/steamapps/common/ShadowOfMordor/bin/
+mv FeralLinuxMessage FeralLinuxMessage.bak
+echo -e '#!/bin/bash\nexit 3\n' > FeralLinuxMessage
+chmod +x FeralLinuxMessage
+```
 
 ## Sid Meier's Civilization V ![](https://img.shields.io/badge/-Playable-green.svg) ![](https://img.shields.io/badge/-Needs Configuring-yellowgreen.svg)
 * Cannot launch via Steam. Must launch `~/.steam/steam/steamapps/common/Sid Meier's Civilization V/Civ5XP`
